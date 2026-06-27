@@ -1,0 +1,7 @@
+Algoritmo CelsiusAFahrenheit
+	Definir celius, fahrenheit Como Real
+	Escribir "Ingrese temperatura en celsius:"
+	Leer celsius
+	fahrenheit <-  (celsius*9/5+32)
+	Escribir "Temperatura en Fahrenheit:", fahrenheit 
+FinAlgoritmo

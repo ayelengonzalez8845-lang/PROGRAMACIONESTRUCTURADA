@@ -1,0 +1,11 @@
+Algoritmo ContarPositivos
+	Definir numero, contador Como Entero
+	contador <- 0
+	Escribir "Ingrese numeros (negativo para terminar):"
+	Leer numero
+	Mientras numero >= 0 Hacer
+		contador <-contador + 1 
+		Leer numero
+	FinMientras
+		Escribir "Cantidad de numeros positivos:", contador
+FinAlgoritmo

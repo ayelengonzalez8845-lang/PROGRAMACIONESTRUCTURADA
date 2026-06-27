@@ -1,0 +1,10 @@
+Algoritmo VoltajeSensor
+	Definir voltaje Como Real
+	Escribir "Ingrese el voltaje"
+	Leer voltaje
+	Si voltaje >= 0 Y voltaje <= 5 Entonces
+		Escribir "Lectura valida"
+	SiNo
+		Escribir "Error: voltaje fuera de rango"
+	Fin Si
+FinAlgoritmo

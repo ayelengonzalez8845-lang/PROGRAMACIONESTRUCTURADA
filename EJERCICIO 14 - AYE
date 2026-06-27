@@ -1,0 +1,13 @@
+Algoritmo ResistenciaSerie
+	Definir n, i Como Entero
+	Definir resistencia, total como real
+	total <- 0
+	Escribir "Cantidad de resistencias:"
+	Leer n
+	Para i <- 1 Hasta n Hacer
+		Escribir "Valor de la resistencia", i, ":"
+		Leer resistencia
+		total <- total + resistencia
+	FinPara
+		Escribir "Resistencia total =", total," ohms"
+FinAlgoritmo

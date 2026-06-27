@@ -1,0 +1,19 @@
+Algoritmo SensorTemperatura
+	Definir temperatura Como Real
+	Definir i, altas Como Entero
+	altas <- 0
+	Para i <- 1 Hasta 10 Hacer
+		Escribir "Temperatura", i, ":"
+		Leer temperatura
+		Si temperatura < 20 Entonces
+			Escribir "Baja"
+		SiNo
+			Si temperatura <= 35 Entonces
+				Escribir "Normal"
+			SiNo
+				Escribir "Alta"
+				altas <- altas + 1
+			Fin Si
+		Fin Si
+	FinPara
+FinAlgoritmo

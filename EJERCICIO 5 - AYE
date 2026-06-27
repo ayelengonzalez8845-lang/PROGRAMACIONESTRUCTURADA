@@ -1,0 +1,10 @@
+
+Algoritmo LeyDeOhm
+	Definir voltaje, resistencia, corriente Como Real
+	Escribir "Ingrese el voltaje:"
+	Leer voltaje
+	Escribir "Ingrese la resistencia:"
+	Leer resistencia
+	corriente <- voltaje/resistencia
+	Escribir "Corriente:", corriente, "A"
+FinAlgoritmo

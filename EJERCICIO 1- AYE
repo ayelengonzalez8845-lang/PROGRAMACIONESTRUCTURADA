@@ -1,0 +1,13 @@
+Algoritmo BienvenidaEstudiantes
+	Definir nombre, carrera Como Cadena
+	Definir edad Como Entero
+	Escribir "Ingresa tu nombre:"
+	Leer nombre 
+	Escribir "Ingresa tu edad:"
+	Leer edad
+	Escribir "Ingresa tu carrera:"
+	Leer carrera
+	Escribir "Bienvenido", nombre 
+	Escribir "Edad:", edad
+	Escribir "Carrera:", carrera
+FinAlgoritmo

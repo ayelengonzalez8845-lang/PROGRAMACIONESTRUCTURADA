@@ -1,0 +1,11 @@
+Algoritmo OperacionesArimeticas
+	Definir numero1, numero2 Como Entero
+	Escribir "Ingrese el primer numero:"
+	Leer numero1
+	Escribir "Ingrese el segundo numero:"
+	Leer numero2 
+	Escribir "Suma:", numero1 + numero2
+	Escribir "Resta:", numero1 - numero2
+	Escribir "Multiplicacion:", numero1 * numero2
+	Escribir "Division:", numero1/numero2
+FinAlgoritmo

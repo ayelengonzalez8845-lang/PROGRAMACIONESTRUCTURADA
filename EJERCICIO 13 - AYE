@@ -1,0 +1,28 @@
+Algoritmo MenuAreas
+	Definir opcion Como Entero
+	Definir radio, base, altura, area Como Real
+	Repetir
+		Escribir "1. Area del circulo"
+		Escribir "2. Area del triangulo"
+		Escribir "3. Salir"
+		Leer opcion
+		Segun opcion Hacer
+				    1:
+					Escribir "Radio:"
+					Leer radio
+					area <- 3.1416 * (radio * radio)
+					Escribir "Area =",area
+					 2:
+						Escribir "Base:"
+						Leer base
+						Escribir "Altura:"
+						Leer altura
+						area <- (base * altura)/2
+						Escribir "Area =",area
+						 3:
+							Escribir "Saliendo..."
+							De Otro Modo:
+								Escribir "Opcion invalida"
+								FinSegun
+								Hasta Que Opcion = 3
+FinAlgoritmo
